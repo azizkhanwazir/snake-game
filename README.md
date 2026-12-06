@@ -2,6 +2,13 @@
 
 A classic Snake game inspired by the Nokia mobile game, made with Python and the turtle module.
 
+Snake Game screenshot
+
+![img.png](img.png)
+![img_1.png](img_1.png)
+![img_2.png](img_2.png)
+
+
 ## Features
 - Slow start, and the snake gets faster each time it eats
 - Score and high score (the high score is saved in a file)
