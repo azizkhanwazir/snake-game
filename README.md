@@ -2,7 +2,7 @@
 
 A classic Snake game inspired by the Nokia mobile game, made with Python and the turtle module.
 
-![Snake Game screenshot](img.png)
+<img src="img.png" alt="Snake Game screenshot" width="350">
 
 ![img.png](img.png)
 ![img_1.png](img_1.png)
