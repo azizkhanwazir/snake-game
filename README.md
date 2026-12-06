@@ -2,12 +2,13 @@
 
 A classic Snake game inspired by the Nokia mobile game, made with Python and the turtle module.
 
-<img src="img.png" alt="Snake Game screenshot" width="350">
+## Screenshots
 
-![img.png](img.png)
-![img_1.png](img_1.png)
-![img_2.png](img_2.png)
+<img src="img.png" alt="Snake Game gameplay" width="450">
 
+<img src="img_1.png" alt="Game over screen" width="450">
+
+<img src="img_2.png" alt="Game over screen with score" width="450">
 
 ## Features
 - Slow start, and the snake gets faster each time it eats
